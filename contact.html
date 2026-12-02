@@ -1,0 +1,414 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Madeena Cane Furniture</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B85D3B',
+        'light-primary': '#043052',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#23476A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#402A00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDEAD',
+        'light-on-tertiary-container': '#432C00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#42474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C3C7CF',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#A7C9F3',
+        'dark-primary': '#A7C9F3',
+        'dark-on-primary': '#073254',
+        'dark-primary-container': '#23476A',
+        'dark-on-primary-container': '#D0E4FF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFDBCF',
+        'dark-tertiary': '#EBC07C',
+        'dark-on-tertiary': '#432C00',
+        'dark-tertiary-container': '#5C3F05',
+        'dark-on-tertiary-container': '#FFDEAD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#42474E',
+        'dark-on-surface-variant': '#C3C7CF',
+        'dark-outline': '#8D9199',
+        'dark-outline-variant': '#42474E',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#3F6185',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } .bg-atelier-surface { background-image: radial-gradient(rgba(4, 48, 82, 0.045) 1px, transparent 1px); background-size: 24px 24px; }</style>
+</head>
+<body class="bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-atelier-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Shell (Matches Home) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
+        <a href="../home/Home.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-3 h-3 rounded-full bg-light-secondary" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">Madeena Cane Furniture</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html#collections" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Collections</a>
+          <a href="../home/Home.html#workshop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Workshop</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#inquiry-form" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Trade inquiry</span>
+          </a>
+          <!-- COMPONENT: button-icon -->
+          <a href="../menu/Menu.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-6 md:px-12 py-12 md:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left Column: Showrooms & Trade Details -->
+        <section class="lg:col-span-5 flex flex-col gap-8">
+          <div class="flex flex-col gap-4">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-design-text-token="label-sm">Showrooms &amp; Trade</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Commission a piece or visit our studio.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Share your room dimensions, ceiling height, or upholstery preferences. Our studio team responds to residential and trade inquiries within one business day.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <!-- COMPONENT: card-interactive -->
+            <div data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-4">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Madeena Cane Furniture — Showroom</h2>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">location_on</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                28-28-41, Jampet, Rajamahendravaram, Andhra Pradesh 533104
+              </p>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Mon – Sat · 10:00 AM – 10:00 PM</span>
+            </div>
+
+            <div data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-4">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Direct Phone &amp; Trade Desk</h2>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">call</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Call or message on WhatsApp for custom swing dimensions, cane sofa sets, and showroom visits.
+              </p>
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+91 99089 91153</span>
+                <!-- COMPONENT: button-with-icon -->
+                <a href="https://wa.me/919908991153" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Column: Trade & Custom Inquiry Form -->
+        <section id="inquiry-form" class="lg:col-span-7">
+          <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-8 md:p-10 flex flex-col gap-6">
+            <div class="flex flex-col gap-1">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request a quote or swatch kit</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Select the furniture lines you are sourcing and leave your project details below.
+              </p>
+            </div>
+
+            <div id="form-confirmation" class="hidden rounded border border-light-primary bg-light-surface-container-low p-4 flex items-center gap-3" role="status">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                Thank you. Your inquiry has been logged for our Rajamahendravaram showroom.
+              </span>
+            </div>
+
+            <form id="contact-form" class="flex flex-col gap-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Full name</span>
+                  <input type="text" required placeholder="e.g., Meera Krishnan" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant transition-colors duration-state-change focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Work email</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">mail</span>
+                    <input type="email" required placeholder="studio@example.com" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-11 pr-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant transition-colors duration-state-change focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+              </div>
+
+              <!-- Topic Selector Chips -->
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Furniture lines of interest</span>
+                <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Furniture lines">
+                  <!-- COMPONENT: chip-filter-active -->
+                  <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="topic-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Cane Swings</span>
+                  </button>
+                  <!-- COMPONENT: chip-action -->
+                  <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="topic-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+                    <span data-design-text-token="label-sm">Cane Chairs</span>
+                  </button>
+                  <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="topic-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+                    <span data-design-text-token="label-sm">Cane Sofa Sets</span>
+                  </button>
+                  <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="topic-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+                    <span data-design-text-token="label-sm">Iron Swings</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Project Dimensions / Notes -->
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Project notes &amp; dimensions</span>
+                <textarea rows="4" placeholder="Share ceiling height for swings, chair count, or delivery city..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant transition-colors duration-state-change focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Includes complimentary cane &amp; iron finish samples.
+                </span>
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">Send trade inquiry</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer Shell (Matches Home) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-2.5 h-2.5 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Madeena Cane Furniture</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-sm" data-design-text-token="body-md">
+            Handwoven cane swings, teak-and-rattan beds, sofa sets, and forged iron swings crafted for enduring architecture.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Showroom</span>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">28-28-41, Jampet</p>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Rajamahendravaram, AP 533104</p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Direct</span>
+          <a href="mailto:shaiksaleem66616@gmail.com" class="font-body text-body-md text-light-primary hover:underline" data-design-text-token="body-md">shaiksaleem66616@gmail.com</a>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+91 99089 91153</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Inline Studio Directory Modal for Isolated Single-Screen Previews -->
+  <div id="contact-preview-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-6" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="w-full max-w-lg rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-8 flex flex-col gap-5 shadow-xl">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-design-text-token="label-sm">Studio Directory</span>
+          <h2 id="contact-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Madeena Cane Furniture</h2>
+        </div>
+        <button id="close-contact-preview-modal" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+        Our full 12-piece catalog (Cane Swings, Cane Chairs, Cane Sofa Sets, and Forged Iron Swings) is on the Home screen. Select a line in the inquiry form here or message us on WhatsApp for pricing and swatches.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <button id="focus-inquiry-form" type="button" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Open inquiry form</span>
+        </button>
+        <a href="https://wa.me/919908991153" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.topic-chip');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var pressed = chip.getAttribute('aria-pressed') === 'true';
+          chip.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+          if (pressed) {
+            chip.classList.remove('bg-light-primary', 'text-light-on-primary');
+            chip.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          } else {
+            chip.classList.add('bg-light-primary', 'text-light-on-primary');
+            chip.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          }
+        });
+      });
+
+      var form = document.getElementById('contact-form');
+      var confirmation = document.getElementById('form-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          confirmation.classList.remove('hidden');
+        });
+      }
+
+      var isIsolatedPreview = window.location.protocol === 'about:' || window.location.protocol === 'blob:' || window.location.pathname.indexOf('/screens/') === -1;
+      var modal = document.getElementById('contact-preview-modal');
+      var closeBtn = document.getElementById('close-contact-preview-modal');
+      var focusFormBtn = document.getElementById('focus-inquiry-form');
+      if (isIsolatedPreview && modal) {
+        document.querySelectorAll('a[href^="../home/Home.html"], a[href="../menu/Menu.html"]').forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            e.preventDefault();
+            modal.classList.remove('hidden');
+          });
+        });
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function () {
+            modal.classList.add('hidden');
+          });
+        }
+        if (focusFormBtn) {
+          focusFormBtn.addEventListener('click', function () {
+            modal.classList.add('hidden');
+            var el = document.getElementById('inquiry-form');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+          });
+        }
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) modal.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
