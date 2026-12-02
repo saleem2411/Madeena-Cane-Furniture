@@ -1,0 +1,886 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madeena Cane Furniture — Handcrafted Cane &amp; Iron Furniture</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B85D3B',
+        'light-primary': '#043052',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#23476A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCF',
+        'light-on-secondary-container': '#5C1A00',
+        'light-tertiary': '#402A00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDEAD',
+        'light-on-tertiary-container': '#432C00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#42474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C3C7CF',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#A7C9F3',
+        'dark-primary': '#A7C9F3',
+        'dark-on-primary': '#073254',
+        'dark-primary-container': '#23476A',
+        'dark-on-primary-container': '#D0E4FF',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFDBCF',
+        'dark-tertiary': '#EBC07C',
+        'dark-on-tertiary': '#432C00',
+        'dark-tertiary-container': '#5C3F05',
+        'dark-on-tertiary-container': '#FFDEAD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#42474E',
+        'dark-on-surface-variant': '#C3C7CF',
+        'dark-outline': '#8D9199',
+        'dark-outline-variant': '#42474E',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#3F6185',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } .bg-atelier-surface { background-image: radial-gradient(rgba(4, 48, 82, 0.045) 1px, transparent 1px); background-size: 24px 24px; }</style>
+</head>
+<body class="bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-atelier-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
+        <a href="../home/Home.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-3 h-3 rounded-full bg-light-secondary" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">Madeena Cane Furniture</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="#collections" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-design-text-token="label-lg">Collections</a>
+          <a href="#workshop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Workshop</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Trade inquiry</span>
+          </a>
+          <!-- COMPONENT: button-icon -->
+          <a href="../menu/Menu.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Asymmetric Editorial Hero -->
+      <section class="max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-design-text-token="label-sm">
+              Handcrafted in Assam Cane &amp; Forged Iron
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Sculptural seating built for sunlit rooms and quiet verandas.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              We bend seasoned rattan cane and forge structural iron by hand for architects, interior studios, and residential courtyards. Made to order in small batches.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#collections" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Explore cane swings</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="../contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Book showroom visit</span>
+              </a>
+            </div>
+
+            <!-- Compact Spec Ledger -->
+            <div class="grid grid-cols-3 gap-6 pt-6 mt-2 border-t border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Materials</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Assam Cane &amp; Iron</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Lead Time</span>
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">4–6 weeks</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Trade Program</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Custom Sizing</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="w-full rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFZQLLxCCv_DEVkeRvhIp_xOF224tbdS80XSDW0l6lD7LMX1JHaUvvxHFkbD9vho1z8NE6yjP_vH0HB8wXTWogSaJvz-zpyXQu8kBp92QAqpqz95PsMGAFRHBPvU9IUGUKjtSfrMEDSD7Mv8TzEfC-3VM6OCkVZwRFVymEzGoST7ux8GWAHS6ndUiViuTSjPcyoPSxmSpKFlNjYWa-oMPGgaJRSqTYZv9HQe8_yaNe0t4KSyQarssQLmQa" alt="Handwoven natural teardrop cane swing crafted by Madeena Cane Furniture" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog Structured Category Showcase -->
+      <section id="collections" class="bg-light-surface-container-low border-y border-light-outline-variant py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-8">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-design-text-token="label-sm">Signature Collection</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Handcrafted cane &amp; iron pieces</h2>
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter furniture lines">
+              <!-- COMPONENT: chip-filter-active -->
+              <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-filter="all" type="button" aria-pressed="true" class="filter-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">All pieces</span>
+              </button>
+              <!-- COMPONENT: chip-action -->
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="cane-swings" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Cane Swings</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="sofa-sets" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Cane Sofa Sets</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="cane-chairs" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Cane Chairs</span>
+              </button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="iron-swings" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Iron Swings</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2-Column Staggered Product Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+
+            <!-- Card 1: Cane Swings -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFZQLLxCCv_DEVkeRvhIp_xOF224tbdS80XSDW0l6lD7LMX1JHaUvvxHFkbD9vho1z8NE6yjP_vH0HB8wXTWogSaJvz-zpyXQu8kBp92QAqpqz95PsMGAFRHBPvU9IUGUKjtSfrMEDSD7Mv8TzEfC-3VM6OCkVZwRFVymEzGoST7ux8GWAHS6ndUiViuTSjPcyoPSxmSpKFlNjYWa-oMPGgaJRSqTYZv9HQe8_yaNe0t4KSyQarssQLmQa" alt="Natural teardrop handwoven cane swing" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Natural Teardrop Cane Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Made to order</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Steam-bent natural rattan frame with open lattice cane weave and reinforced top suspension loop.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Natural Rattan</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Cane Sofa Sets -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="sofa-sets" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeyGnwtNTa_dMQAtOZDmpsI-n_bl9pGRCGq4s0BqSF_BqbwRdUegX-_PzVpfV7Ci28S2ORfyykkOZMjEZFEl2-3ru2X8M3k_z4ausw1QB1Of8pJwIkY1Zm9gPuIpDf0S-EX12qaMEYzxNX1MyDOtW8YmY7kzyjbtD75d6FFmI94houAlh0DAdaNdrxRALLhkOJ0-j_sjONXXZLama_80Yt4HHz45utwygPwwJJYFj3uqLjcchyEH_cF04" alt="Complete 4-piece woven cane sofa set with maroon cushions and glass coffee table" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Sofa Sets</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Sunburst 4-Piece Cane Sofa Set</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Full set</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Three-seater cane sofa, two matching armchairs, and a glass-top woven coffee table with tailored cushions.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3+1+1 + Table</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Iron Swings (Black & White) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="iron-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJL4SXEtA93Q78Ejqo3GyM_PeA1ebq5LwDX8pcjYbsFjiMH4Qwsa8HFZsiUZWMetsrd4_1wcEa_cYcvpYwmgPkU76uFh440eNjxqGwILY6wtjUlzrCiv--3n40agvvjK-DewS38_lY5GniCbsx2Tc33GJlh3OjA9hBWMTBtndvh85n7yEaMTA4KhAWQOiL7vFrjOgS8hOA6g0D0WrkCl6clm8RRxxdFrKQ89fPco4ekPyIyPLq-ALdVEeTjKv1qoBTdgc8vg" alt="Black and white woven iron teardrop swing" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Iron Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Charcoal Weave Iron Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">All-weather</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Heavy-gauge iron frame wrapped in durable monochrome weave with top hanging ring for balconies and verandas.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Black &amp; White</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: Iron Swings (Red & White) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="iron-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiWGY4CgmKkQq0I02l56Ar-4CMaa6cM5AEio9ZlzOr-XeT3EYxPyQefNvaUjDXrD11PP9hZbVWxQTVnQ4DLGZH2Pnk0IZv0Y1cECZHk6MESTm3qc6l3_fdokAVCGbmffO8_-2T1AKmyGVw1UhGBAT-jHFydLLmMknL3xYpBGv-AP0r99w5KxJnOa03zOR2pSzHcco62FdQ4srPNvZ-jjS3JmcUWYUtPdLJivaMAWG95vnLWaNsqh8fJSmi7u5_O70z3w" alt="Red and white woven iron teardrop swing" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Iron Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Coral Lattice Iron Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">All-weather</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Hand-woven coral red and white pattern over a welded iron teardrop basket for covered terraces and gardens.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Coral &amp; White</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: Iron Swings (Pink) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="iron-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlVeFqPWxO5HwTudw_dGO38xNftS5uwZe6PUDoSpY4spQ6w4gH51Z-ybl0HOn-O9dZffvkOYXeJeneSMzk4f4_0slF27R-OgnGK9dyH6rUUiIiLKsrtDS68KQbBGBlm1OT_BC6780PCzQTMR46Bs_BGiTuE6O8Cj7Zk2Ni8W3NOuAU3Rj4mO9zu_TdtIqShUFoi_BrVkc-lmyvYehTvic9pAMCowqkBvaqXTgahEIFmzymZ6T31IqSd4TCVZPIH6w" alt="Pink woven iron teardrop swing" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Iron Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Rose Weave Iron Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">All-weather</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Vibrant rose-pink woven iron swing built for indoor lounges, bedrooms, and sunlit patio corners.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Rose Pink</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6: Iron Swings (Green) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="iron-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAHolbuMZ6_sETabwoe4R1vdcnkoLtZ0yGAZZQCk-VF7QVN5TQlVNxBzzAG1rxpsVvHdtZVomip4q0_GtmgH_5n8eTN7d2iVxSYoA2t8pYscYuQlLhhaa4uvBgy6hdyiaz__rLj7S9Es5PdnVNKyJAFNxhyNOeBH2ovflloEG7ryWngQQQL6FOO_KctcOpIBKGrXD6-6hOYPicu_9p8d6gqwkuEkV9DvSY57wVBv4nYNSOFBIs6E5WL8z1uaikbW03Kes" alt="Lime green woven iron teardrop swing" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Iron Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Meadow Weave Iron Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">All-weather</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Bright lime-green woven iron basket swing designed for garden porches and outdoor courtyards.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Meadow Green</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 7: Cane Swings (Heart Lattice) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOykjx45Fe_uTfLvwMQqz5uqb6JG9Mq_umYBLlRSKbwx07oJQYl723b5DOtxMBNoiiCQvwoXGWu1HaiImqossQl4ZuR6fpC8LqnuaPzEnC9yLOTDFvXXpsel-mcyORH27A7cGcSuBY66o1XxMql6wxho5-ERugh9OM5CReA8DKjESC-oC6FQNf1TWoIbF64EHF1RaLLDOxe5RKWFWxD7Z5YKIsARbCTdOdarwBcIlVSMPU7OhmK-MKNPI5hpSHdT7IBw" alt="Braided arch cane swing with heart-shaped lattice backrest" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Heart Lattice Cane Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Made to order</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Braided rattan arch frame with a signature heart-shaped lattice backrest and slatted cane seat.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Braided Rattan</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 8: Cane Swings (Sunburst Arch) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrACHEeiUFSld0Yjij97ipZW4jri30s1Nwl7PREvt0m8-F3AnOGpchix3gJwUrWG5U7OzUHS56hZ3BSao5bAusacdeAo4me77XGEwzsXSsXjJjE1PfUS6QwD7bOO3wHT5SmaKeuv6Qn2j9rOWRyHnVxqQa8Xc3FsqjPZ0f2lFq27qj1yLYUbmpHLXHMB5YMH-6yTDZVbbn316Sry6LSk9rcGhwTUYA_IqQPYMNqNbAt-UoiAP07HEwGa2ALXM9bRL94qjKETkQ" alt="Tall arched cane swing with radial sunburst crown and leaf backrest" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Sunburst Arch Cane Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Made to order</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Tall arched cane frame featuring radial sunburst crown spokes, leaf-shaped backrest, and slatted seat.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Natural Cane</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 9: Cane Swings (Braided Arch) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCmL8iqeXjW8M_4E01wHSBs8dPZPvDYWDlb72S-Qj6CxBl9_A8M511OeGHjDdVm024mBlXHtsh2IHMEfTSSfEMqMKvamp6cacM5oBadgFqvjphjGTwQy1r1zye_FNGF3NirkSFEUwgxvFwXJW8uusopFquFL0HzVXTamRPFN084TgKw_WFzZ_h1n74sIYAef8UAyLStEr7Oeaae34CVuG-L548uf2FuU0_18hpxzGqNZR9A9iL3dIJWlKeFlEMQJPrxVJd" alt="Golden braided arch cane swing with rounded lattice backrest" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Braided Arch Cane Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Made to order</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Hand-braided golden rattan arch with rounded lattice back support and reinforced suspension loop.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Golden Rattan</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 10: Cane Chairs (Lounge Chair) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-chairs" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHnzgmtvqed6pkZUaCWW4DQ75N8RIBp9YQyl5Ve3nIfP1Dab-5V-c2kzQUr09h-9wORzdWSmwJ0os-Melf2EFuBZxvNb_vBc4mbN39ehaMCeJpdmQnTnf1-8BXfUIDtfV0o4fmGzVAZrf64UXMfRcqbcFYqDBy0n2LQJSU_S0nWZzVrpc5Iv6RO0VB7HByVQ0__mNf4ifxkK1I5VXQnkmoemor4RpsGD2o-4OuzRSuaR6579Xq7-yRn8YKWOZXoJP00qA" alt="Hand-bent cane lounge armchair in side profile with striped cushion" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Chairs</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Curved Cane Lounge Chair</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Single piece</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Sculpted side-profile cane armchair with sweeping armrests and a tailored striped seat cushion.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Bent Rattan</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 11: Cane Swings (Teardrop Arch) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnU7pW7pbKaT4dIapXSDSXMoOW7zTMOvYJcShztOyzkfSfOhILHNcePDU7gIK5A6_-LByODkeVYBhziSkuQRzi2ZJKTyNoJPhVek-I2pQnI0kyqGcQ-ziTs5_x0qeW9bWZli8Dy7TX-J6G999SdnBp76PYC6ULS4sq5ZmqvMxKMlDV_2HJ3g8bsTE6MgLDYpDpMjAC0kFsXdv-j-E1LC2FBRw0_jrnklXK_KKiZFmi1kTjV6LcWLCwuC4O_C7J8wg2ueohdEPIcxzOOw" alt="Arched cane swing with sunburst top and curved teardrop slatted backrest" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Teardrop Arch Cane Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Made to order</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Arched cane swing pairing a radial sunburst crown with a curved teardrop-slatted backrest.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Steam-Bent Cane</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 12: Cane Swings (Royal Peacock) -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="cane-swings" class="product-card h-full flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-shadow duration-state-change ease-state-change hover:shadow-md">
+              <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQHKy7hulc9yuP7uBWMPG81eC0OZAXCxU9khraZREG-LNMt6LHV6BVTFvhWN4-vUq5pLYl8F1hgdr_ws_f4GSTBbbOWftYOj5pjEnp5p_QUdqcYPj1AiUTlG6qkQnb6tiGYz4Ojf8r4mrswYK_UB2CB4Mj4JHMGS4h6DzVVyjmFg0_EJQcwBVhM4n9xNtbm-wne3fvl3500XwEbgr8VFvhMnqL1iB6V9K5iNteoybxsBn_70WIiuw5G4unHVFCRo_Mg9A" alt="Braided arch cane swing with radiating peacock-fan backrest motif" class="w-full h-full object-cover">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <header class="flex items-start justify-between gap-4">
+                    <div>
+                      <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Cane Swings</span>
+                      <h3 class="font-headline text-headline-md text-light-on-surface mt-1" data-design-text-token="headline-md">Royal Peacock Cane Swing</h3>
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface tabular-nums shrink-0" data-design-text-token="mono-sm">Made to order</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Ornate braided cane arch with a radiating peacock-fan backrest motif and wide slatted seat.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Braided Rattan</span>
+                  <a href="../contact/Contact.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1" data-design-text-token="label-lg">
+                    Request spec <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Craftsmanship & Trade Band -->
+      <section id="workshop" class="max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-16">
+        <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-7 aspect-[4/3] lg:aspect-auto lg:h-[420px] bg-light-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgd3oSXYbxN6GucjAK75xroXyvjeb58dYG8jK8gcjwekZoojNa2xZmqMebyPzMII-GwiCi8WfhFFNcRpfQ8zhaf3VrgaylFYybSkzohRZ2jrzOb0zmPWJls34GyjABJd5kx10s-rIp1QUVspLAplbtGdXTCPoM4N_KmaO35jLViO_uqLm6P3S66NqJTPF6JNY4oTg7YUsy6UjRxcG0lrsuyZSYnBbkxyIJdpRmNj8iEyeJjNWCkSYZO3FawYJgoA" alt="Close-up of hand-bent cane armchair with woven sunburst backrest" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 p-8 md:p-12 flex flex-col gap-5">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-design-text-token="label-sm">Trade &amp; Bespoke</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Built to your ceiling height and room proportions
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              We partner with architects and interior designers to customize chain drops, bed widths, and upholstery fabrics. Request physical cane and iron finish swatches for client presentations.
+            </p>
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="../contact/Contact.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                <span data-design-text-token="label-lg">Start a trade inquiry</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="https://wa.me/919908991153" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Shell -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-2.5 h-2.5 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Madeena Cane Furniture</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-sm" data-design-text-token="body-md">
+            Handwoven cane swings, teak-and-rattan beds, sofa sets, and forged iron swings crafted for enduring architecture.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Showroom</span>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">28-28-41, Jampet</p>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Rajamahendravaram, AP 533104</p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-2">
+          <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Direct</span>
+          <a href="mailto:shaiksaleem66616@gmail.com" class="font-body text-body-md text-light-primary hover:underline" data-design-text-token="body-md">shaiksaleem66616@gmail.com</a>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+91 99089 91153</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Inline Contact Modal for Isolated Single-Screen Previews -->
+  <div id="preview-contact-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-6" role="dialog" aria-modal="true" aria-labelledby="preview-contact-title">
+    <div class="w-full max-w-lg rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-8 flex flex-col gap-5 shadow-xl">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-design-text-token="label-sm">Showroom &amp; Trade</span>
+          <h2 id="preview-contact-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Madeena Cane Furniture</h2>
+        </div>
+        <button id="close-contact-modal" type="button" aria-label="Close contact dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-3 border-y border-light-outline-variant py-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Address</span>
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">28-28-41, Jampet, Rajamahendravaram, Andhra Pradesh 533104</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Showroom Hours</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mon – Sat, 10:00 AM – 10:00 PM</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Direct Phone</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">+91 99089 91153</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Email</span>
+          <a href="mailto:shaiksaleem66616@gmail.com" class="font-body text-body-md text-light-primary hover:underline" data-design-text-token="body-md">shaiksaleem66616@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://wa.me/919908991153" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+        </a>
+        <a href="tel:+919908991153" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg">Call showroom</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inline Menu Overlay for Isolated Single-Screen Previews -->
+  <div id="preview-menu-modal" class="hidden fixed inset-0 z-50 bg-light-surface overflow-y-auto" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="min-h-[1024px] flex flex-col justify-between bg-atelier-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
+          <div class="flex items-center gap-3">
+            <span class="w-3 h-3 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">Madeena Cane Furniture</span>
+          </div>
+          <button id="close-menu-modal" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="flex-1 max-w-7xl w-full mx-auto px-6 md:px-12 py-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <nav aria-label="Preview studio menu" class="lg:col-span-7 flex flex-col gap-3">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary mb-2" data-design-text-token="label-sm">Explore Studio</span>
+          <button type="button" data-preview-filter="all" class="preview-menu-link text-left group flex items-center justify-between gap-6 py-3 border-b border-light-outline-variant hover:border-light-primary">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-lg">Home &amp; Overview</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">01</span>
+          </button>
+          <button type="button" data-preview-filter="cane-swings" class="preview-menu-link text-left group flex items-center justify-between gap-6 py-3 border-b border-light-outline-variant hover:border-light-primary">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-lg">Cane Swings</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">02</span>
+          </button>
+          <button type="button" data-preview-filter="cane-chairs" class="preview-menu-link text-left group flex items-center justify-between gap-6 py-3 border-b border-light-outline-variant hover:border-light-primary">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-lg">Cane Chairs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">03</span>
+          </button>
+          <button type="button" data-preview-filter="sofa-sets" class="preview-menu-link text-left group flex items-center justify-between gap-6 py-3 border-b border-light-outline-variant hover:border-light-primary">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-lg">Cane Sofa Sets</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">04</span>
+          </button>
+          <button type="button" data-preview-filter="iron-swings" class="preview-menu-link text-left group flex items-center justify-between gap-6 py-3 border-b border-light-outline-variant hover:border-light-primary">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-lg">Forged Iron Swings</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">05</span>
+          </button>
+          <button type="button" id="preview-menu-contact" class="text-left group flex items-center justify-between gap-6 py-3 border-b border-light-outline-variant hover:border-light-primary">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">Contact &amp; Showrooms</span>
+            <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">arrow_outward</span>
+          </button>
+        </nav>
+
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden">
+            <div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJL4SXEtA93Q78Ejqo3GyM_PeA1ebq5LwDX8pcjYbsFjiMH4Qwsa8HFZsiUZWMetsrd4_1wcEa_cYcvpYwmgPkU76uFh440eNjxqGwILY6wtjUlzrCiv--3n40agvvjK-DewS38_lY5GniCbsx2Tc33GJlh3OjA9hBWMTBtndvh85n7yEaMTA4KhAWQOiL7vFrjOgS8hOA6g0D0WrkCl6clm8RRxxdFrKQ89fPco4ekPyIyPLq-ALdVEeTjKv1qoBTdgc8vg" alt="Charcoal Weave Iron Swing" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 flex flex-col gap-2">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Featured Piece</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Charcoal Weave Iron Swing</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">All-weather woven iron basket swing built for balconies, porches, and covered courtyards.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-6 pt-2">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Showroom Hours</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mon – Sat, 10:00 AM – 10:00 PM</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Direct Phone</span>
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+91 99089 91153</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.product-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+          chip.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var isIsolatedPreview = window.location.protocol === 'about:' || window.location.protocol === 'blob:' || window.location.pathname.indexOf('/screens/') === -1;
+      var modal = document.getElementById('preview-contact-modal');
+      var closeBtn = document.getElementById('close-contact-modal');
+      var menuModal = document.getElementById('preview-menu-modal');
+      var closeMenuBtn = document.getElementById('close-menu-modal');
+      var menuContactBtn = document.getElementById('preview-menu-contact');
+
+      if (isIsolatedPreview && modal) {
+        document.querySelectorAll('a[href="../contact/Contact.html"]').forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            e.preventDefault();
+            modal.classList.remove('hidden');
+          });
+        });
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function () {
+            modal.classList.add('hidden');
+          });
+        }
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            modal.classList.add('hidden');
+          }
+        });
+      }
+
+      if (isIsolatedPreview && menuModal) {
+        document.querySelectorAll('a[href="../menu/Menu.html"]').forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            e.preventDefault();
+            menuModal.classList.remove('hidden');
+          });
+        });
+        if (closeMenuBtn) {
+          closeMenuBtn.addEventListener('click', function () {
+            menuModal.classList.add('hidden');
+          });
+        }
+        document.querySelectorAll('.preview-menu-link').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var filter = btn.getAttribute('data-preview-filter');
+            menuModal.classList.add('hidden');
+            var targetChip = document.querySelector('.filter-chip[data-filter="' + filter + '"]');
+            if (targetChip) targetChip.click();
+            var collections = document.getElementById('collections');
+            if (collections) collections.scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+        if (menuContactBtn && modal) {
+          menuContactBtn.addEventListener('click', function () {
+            menuModal.classList.add('hidden');
+            modal.classList.remove('hidden');
+          });
+        }
+      }
+      document.querySelectorAll('img').forEach(function (img) {
+        function retryImgPath() {
+          var src = img.getAttribute('src') || '';
+          var srcset = img.getAttribute('srcset') || '';
+          var file = src.split('/').pop();
+          if (!file) return;
+          if (src.indexOf('../../images/') === 0) {
+            img.setAttribute('src', '/images/' + file);
+            if (srcset) img.setAttribute('srcset', srcset.replace(/\.\.\/\.\.\/images\//g, '/images/'));
+          } else if (src.indexOf('/images/') === 0) {
+            img.setAttribute('src', 'images/' + file);
+            if (srcset) img.setAttribute('srcset', srcset.replace(/\/images\//g, 'images/'));
+          } else {
+            img.removeEventListener('error', retryImgPath);
+          }
+        }
+        img.addEventListener('error', retryImgPath);
+        if (img.complete && img.naturalWidth === 0) {
+          retryImgPath();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
